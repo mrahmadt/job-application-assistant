@@ -4,6 +4,16 @@ Give it your résumé. See jobs that fit. Say **apply** for a job you want, or *
 
 Choose a picture to see it at full size.
 
+## IT job examples
+
+| 9 · IT support specialist | 10 · Front-end developer |
+| --- | --- |
+| [![Share a résumé, review a help desk job that needs Microsoft 365, and say Apply to send the tailored résumé.](09-it-support.png)](09-it-support.png) | [![A developer asks for remote React work, sees a matching opening, and chooses to apply.](10-frontend-match.png)](10-frontend-match.png) |
+| **11 · Data analyst** | **12 · Systems administrator** |
+| [![SQL and Excel are highlighted on both the résumé and the job posting, showing why the data analyst role fits.](11-data-analyst-match.png)](11-data-analyst-match.png) | [![A search every three days finds a systems administrator role. The assistant applies only after the applicant approves it.](12-sysadmin-alert.png)](12-sysadmin-alert.png) |
+
+Editable pictures: [IT support](09-it-support.svg) · [Front-end development](10-frontend-match.svg) · [Data analysis](11-data-analyst-match.svg) · [Systems administration](12-sysadmin-alert.svg).
+
 ## Steps + sample chats
 
 Four more examples that combine a numbered guide with what you and your assistant might actually say.
