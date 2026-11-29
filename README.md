@@ -32,7 +32,7 @@ Attach your résumé as a **PDF or Word file (`.docx`)**. If you're using a fold
 
 Try this. Change the role, location, and websites to suit you:
 
-> Use Job Application Assistant. My résumé is `Resume.pdf`. Find office jobs near Leeds. I can work on site two days a week. Look on Indeed and North Street Library’s careers page. Show me the jobs before you apply.
+> Use Job Application Assistant. My résumé is `Resume.pdf`. Find office jobs near Leeds where I can work on site two days a week. Check employers’ careers pages and any listings you can check on Indeed. Send me the links and tell me why each job fits.
 
 You can ask for **one search** or say **“Check these sites every three days.”** The assistant will tell you whether it could set up the repeat search. If your app can't run scheduled tasks, come back and say “Find new jobs.” A scheduled search finds jobs; it doesn't apply for them.
 
