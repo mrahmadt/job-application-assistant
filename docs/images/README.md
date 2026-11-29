@@ -4,6 +4,20 @@ Give it your résumé. See jobs that fit. Say **apply** for a job you want, or *
 
 Choose a picture to see it at full size.
 
+## Steps + sample chats
+
+Four more examples that combine a numbered guide with what you and your assistant might actually say.
+
+| 5 · Bakery walkthrough | 6 · Bike shop in four messages |
+| --- | --- |
+| [![Four steps show a bakery assistant sharing a résumé, finding a morning shift, saying apply, and getting a receipt.](05-bakery-walkthrough.png)](05-bakery-walkthrough.png) | [![A bike mechanic asks for a regular search, reviews a match, approves the shop, and gets a receipt for the application.](06-bike-shop-story.png)](06-bike-shop-story.png) |
+| **7 · Two bookshops, one application** | **8 · A garden centre asks a question** |
+| [![An applicant compares two bookshops, skips one, and has the assistant send a tailored résumé only to the other.](07-bookshop-shortlist.png)](07-bookshop-shortlist.png) | [![A nursery applicant approves the job, answers a question about Saturday work, then gets the sent application and résumé copy.](08-garden-centre-qa.png)](08-garden-centre-qa.png) |
+
+Editable pictures: [Bakery](05-bakery-walkthrough.svg) · [Bike shop](06-bike-shop-story.svg) · [Bookshops](07-bookshop-shortlist.svg) · [Garden centre](08-garden-centre-qa.svg).
+
+## Original four
+
 | 1 · Four simple steps | 2 · A sample chat |
 | --- | --- |
 | [![Four steps: share your résumé, review job matches, choose apply or skip, then send the application with the tailored résumé.](01-four-steps.png)](01-four-steps.png) | [![Sample chat: a person shares a résumé, reviews an office job, says yes to applying, and gets a confirmation.](02-sample-chat.png)](02-sample-chat.png) |
