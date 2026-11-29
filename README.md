@@ -4,6 +4,8 @@ Use **Claude or Codex** to find jobs and apply for the ones you choose. Give it 
 
 When you say yes, the assistant makes a résumé for that opening, attaches it to the employer's form, and submits the application through the browser. It keeps your original résumé and a copy of the one it sent.
 
+![SQL and Excel appear in both the résumé and the data analyst posting. When you say “Apply,” the assistant highlights that experience and submits the application.](docs/images/11-data-analyst-match.png)
+
 ## 1. Add the skill
 
 Choose the app you use. You only need one.
